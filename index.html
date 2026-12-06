@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Huurbaken — Verkoop uw verhuurde woning met een helder plan (demo)</title>
+    <meta
+      name="description"
+      content="Huurbaken (fictief merk, portfoliodemo) koopt verhuurde woningen, appartementen en woongebouwen rechtstreeks van eigenaren in Duitsland. Vertel ons over uw woning."
+    />
+    <meta name="theme-color" content="#173D35" />
+    <meta name="robots" content="noindex" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Huurbaken — Verkoop uw verhuurde woning met een helder plan (demo)" />
+    <meta property="og:description" content="Huurbaken (fictief merk, portfoliodemo) koopt verhuurde woningen, appartementen en woongebouwen rechtstreeks van eigenaren in Duitsland." />
+    <meta property="og:locale" content="nl_NL" />
+    <meta property="og:image" content="/images/01-courtyard-day-medium.webp" />
+    <link rel="alternate" hreflang="nl" href="/nl" />
+    <link rel="alternate" hreflang="en" href="/en" />
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <!-- Essential preloads only: the two Latin font files and the hero image. -->
+    <!-- adobe-fonts -->
+    <link rel="preload" href="/fonts/roboto-serif-latin-display.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link
+      rel="preload"
+      as="image"
+      type="image/webp"
+      href="/images/01-courtyard-day-medium.webp"
+      imagesrcset="/images/01-courtyard-day-small.webp 640w, /images/01-courtyard-day-medium.webp 1100w, /images/01-courtyard-day-full.webp 1672w"
+      imagesizes="100vw"
+      fetchpriority="high"
+    />
+    <style>
+      /* Critical paint before the bundle: forest canvas, no flash of white. */
+      html { background: #173D35; }
+      body { margin: 0; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <p style="color:#F4F1E8;font-family:sans-serif;padding:2rem">
+        Huurbaken — demowebsite. Schakel JavaScript in om deze pagina te bekijken. / Please enable JavaScript to view this demo.
+      </p>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
