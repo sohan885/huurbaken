@@ -1,0 +1,330 @@
+{
+  "brand": "Huurbaken",
+  "notice": "All images are synthetic concept visuals. Eight generated scenes plus three explicitly labelled derivative crops. No 3D assets, real case studies or foreground layers are included.",
+  "assets": [
+    {
+      "id": "01-courtyard-day",
+      "kind": "generated-photo",
+      "original": "images/originals/01-courtyard-day.png",
+      "width": 1672,
+      "height": 941,
+      "use": "Hero, opening and building typology",
+      "alt": {
+        "nl": "Een woongebouw met een groene binnenplaats in ochtendlicht.",
+        "en": "A residential building with a leafy courtyard in morning light."
+      },
+      "suggestedObjectPositionPercent": [
+        53,
+        49
+      ],
+      "variants": [
+        {
+          "file": "images/web/01-courtyard-day-full.webp",
+          "width": 1672,
+          "height": 941,
+          "bytes": 482626
+        },
+        {
+          "file": "images/web/01-courtyard-day-medium.webp",
+          "width": 1100,
+          "height": 619,
+          "bytes": 196690
+        },
+        {
+          "file": "images/web/01-courtyard-day-small.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 71650
+        }
+      ]
+    },
+    {
+      "id": "02-courtyard-dusk",
+      "kind": "generated-photo",
+      "original": "images/originals/02-courtyard-dusk.png",
+      "width": 1672,
+      "height": 941,
+      "use": "Day/dusk transition and final invitation",
+      "alt": {
+        "nl": "Dezelfde binnenplaats in de schemering met warm verlichte ramen.",
+        "en": "The same courtyard at dusk with warmly lit windows."
+      },
+      "suggestedObjectPositionPercent": [
+        53,
+        49
+      ],
+      "variants": [
+        {
+          "file": "images/web/02-courtyard-dusk-full.webp",
+          "width": 1672,
+          "height": 941,
+          "bytes": 343996
+        },
+        {
+          "file": "images/web/02-courtyard-dusk-medium.webp",
+          "width": 1100,
+          "height": 619,
+          "bytes": 133398
+        },
+        {
+          "file": "images/web/02-courtyard-dusk-small.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 49032
+        }
+      ]
+    },
+    {
+      "id": "03-neighbourhood",
+      "kind": "generated-photo",
+      "original": "images/originals/03-neighbourhood.png",
+      "width": 1672,
+      "height": 941,
+      "use": "Framed-to-fullscreen reveal and rented-home chapter",
+      "alt": {
+        "nl": "Een rustige straat met bakstenen en gepleisterde woonhuizen en volwassen bomen.",
+        "en": "A quiet street of brick and rendered residential buildings and mature trees."
+      },
+      "suggestedObjectPositionPercent": [
+        67,
+        50
+      ],
+      "variants": [
+        {
+          "file": "images/web/03-neighbourhood-full.webp",
+          "width": 1672,
+          "height": 941,
+          "bytes": 574644
+        },
+        {
+          "file": "images/web/03-neighbourhood-medium.webp",
+          "width": 1100,
+          "height": 619,
+          "bytes": 232970
+        },
+        {
+          "file": "images/web/03-neighbourhood-small.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 84148
+        }
+      ]
+    },
+    {
+      "id": "04-interior",
+      "kind": "generated-photo",
+      "original": "images/originals/04-interior.png",
+      "width": 1672,
+      "height": 941,
+      "use": "Rented-apartment chapter and editorial detail",
+      "alt": {
+        "nl": "Een lichte woonkamer met houten vloer en uitzicht op een groene binnenplaats.",
+        "en": "A bright living room with timber flooring and views of a leafy courtyard."
+      },
+      "suggestedObjectPositionPercent": [
+        72,
+        55
+      ],
+      "variants": [
+        {
+          "file": "images/web/04-interior-full.webp",
+          "width": 1672,
+          "height": 941,
+          "bytes": 227990
+        },
+        {
+          "file": "images/web/04-interior-medium.webp",
+          "width": 1100,
+          "height": 619,
+          "bytes": 89340
+        },
+        {
+          "file": "images/web/04-interior-small.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 34924
+        }
+      ]
+    },
+    {
+      "id": "05-material-detail",
+      "kind": "generated-photo",
+      "original": "images/originals/05-material-detail.png",
+      "width": 1086,
+      "height": 1448,
+      "use": "Tall editorial detail and material reassurance",
+      "alt": {
+        "nl": "Een houten entreedeur met messing handgreep naast licht stucwerk en baksteen.",
+        "en": "A timber entrance door with a brass handle beside pale plaster and brick."
+      },
+      "suggestedObjectPositionPercent": [
+        56,
+        55
+      ],
+      "variants": [
+        {
+          "file": "images/web/05-material-detail-full.webp",
+          "width": 1086,
+          "height": 1448,
+          "bytes": 320944
+        },
+        {
+          "file": "images/web/05-material-detail-medium.webp",
+          "width": 1086,
+          "height": 1448,
+          "bytes": 236328
+        },
+        {
+          "file": "images/web/05-material-detail-small.webp",
+          "width": 640,
+          "height": 853,
+          "bytes": 85656
+        }
+      ]
+    },
+    {
+      "id": "06-owner-conversation",
+      "kind": "generated-photo",
+      "original": "images/originals/06-owner-conversation.png",
+      "width": 1672,
+      "height": 941,
+      "use": "Personal conversation chapter and inquiry introduction",
+      "alt": {
+        "nl": "Conceptbeeld van een eigenaar en een adviseur in gesprek aan een houten tafel.",
+        "en": "Concept image of an owner and an advisor talking at a timber table."
+      },
+      "suggestedObjectPositionPercent": [
+        66,
+        50
+      ],
+      "variants": [
+        {
+          "file": "images/web/06-owner-conversation-full.webp",
+          "width": 1672,
+          "height": 941,
+          "bytes": 191336
+        },
+        {
+          "file": "images/web/06-owner-conversation-medium.webp",
+          "width": 1100,
+          "height": 619,
+          "bytes": 80314
+        },
+        {
+          "file": "images/web/06-owner-conversation-small.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 35642
+        }
+      ]
+    },
+    {
+      "id": "07-neighbourhood-aerial",
+      "kind": "generated-photo",
+      "original": "images/originals/07-neighbourhood-aerial.png",
+      "width": 1672,
+      "height": 941,
+      "use": "Expansive location chapter",
+      "alt": {
+        "nl": "Een luchtbeeld van een groene Duitse woonwijk met binnenplaatsen.",
+        "en": "An aerial view of a leafy German residential neighbourhood and courtyards."
+      },
+      "suggestedObjectPositionPercent": [
+        53,
+        55
+      ],
+      "variants": [
+        {
+          "file": "images/web/07-neighbourhood-aerial-full.webp",
+          "width": 1672,
+          "height": 941,
+          "bytes": 503140
+        },
+        {
+          "file": "images/web/07-neighbourhood-aerial-medium.webp",
+          "width": 1100,
+          "height": 619,
+          "bytes": 204956
+        },
+        {
+          "file": "images/web/07-neighbourhood-aerial-small.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 73830
+        }
+      ]
+    },
+    {
+      "id": "08-courtyard-life",
+      "kind": "generated-photo",
+      "original": "images/originals/08-courtyard-life.png",
+      "width": 1672,
+      "height": 941,
+      "use": "Quiet residential-life pause and reassurance",
+      "alt": {
+        "nl": "Een rustige groene binnenplaats met een houten bank bij een woongebouw.",
+        "en": "A quiet leafy courtyard with a timber bench beside a residential building."
+      },
+      "suggestedObjectPositionPercent": [
+        60,
+        56
+      ],
+      "variants": [
+        {
+          "file": "images/web/08-courtyard-life-full.webp",
+          "width": 1672,
+          "height": 941,
+          "bytes": 368126
+        },
+        {
+          "file": "images/web/08-courtyard-life-medium.webp",
+          "width": 1100,
+          "height": 619,
+          "bytes": 148826
+        },
+        {
+          "file": "images/web/08-courtyard-life-small.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 59006
+        }
+      ]
+    },
+    {
+      "id": "09-interior-portrait-crop",
+      "kind": "derived-crop",
+      "parent": "04-interior",
+      "file": "images/web/09-interior-portrait-crop.webp",
+      "width": 706,
+      "height": 941,
+      "alt": {
+        "nl": "Een lichte woonkamer met houten vloer en uitzicht op een groene binnenplaats.",
+        "en": "A bright living room with timber flooring and views of a leafy courtyard."
+      }
+    },
+    {
+      "id": "10-facade-portrait-crop",
+      "kind": "derived-crop",
+      "parent": "01-courtyard-day",
+      "file": "images/web/10-facade-portrait-crop.webp",
+      "width": 706,
+      "height": 941,
+      "alt": {
+        "nl": "Een woongebouw met een groene binnenplaats in ochtendlicht.",
+        "en": "A residential building with a leafy courtyard in morning light."
+      }
+    },
+    {
+      "id": "11-street-portrait-crop",
+      "kind": "derived-crop",
+      "parent": "03-neighbourhood",
+      "file": "images/web/11-street-portrait-crop.webp",
+      "width": 706,
+      "height": 941,
+      "alt": {
+        "nl": "Een rustige straat met bakstenen en gepleisterde woonhuizen en volwassen bomen.",
+        "en": "A quiet street of brick and rendered residential buildings and mature trees."
+      }
+    }
+  ]
+}
